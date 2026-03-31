@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Base de datos
+database/*.db
+
+# Reportes generados
+*.xlsx
+*.pdf
+
+# Entorno virtual
+.env
